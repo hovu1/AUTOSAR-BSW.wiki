@@ -1,4 +1,0 @@
-    - The application sends/receives signals via the Runtime Environment (RTE).
-    - It doesn’t need to know the details of CAN IDs or frame formats.
-    - Application Layer contains Software Components (SWCs) that implement vehicle functions such as sensor data processing, control algorithms, or actuators.
-    - RTE acts as middleware, automatically handling the routing of signals and service calls between SWCs and BSW modules.
